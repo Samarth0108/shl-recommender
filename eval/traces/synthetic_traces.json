@@ -1,0 +1,107 @@
+[
+  {
+    "id": "trace_java_stakeholder",
+    "persona": "Engineering hiring manager hiring a mid-level backend Java developer who also needs to work closely with business stakeholders.",
+    "facts": {
+      "role": "Java developer",
+      "seniority": "Mid-Professional, ~4 years experience",
+      "skills": ["Java", "stakeholder communication"],
+      "constraints": "no hard duration limit"
+    },
+    "turns": [
+      "Hiring a Java developer who works with stakeholders",
+      "Mid-level, around 4 years"
+    ],
+    "relevant_assessment_ids": ["java-8-new", "java-frameworks", "spring-new", "hibernate-new", "opq32r", "manager-sjt"]
+  },
+  {
+    "id": "trace_python_data_science",
+    "persona": "Data team lead hiring a Python-focused data scientist.",
+    "facts": {"role": "Data scientist", "skills": ["Python", "machine learning", "data analysis"], "seniority": "Mid-Professional"},
+    "turns": [
+      "I'm hiring a data scientist who mainly codes in Python",
+      "They need to build and validate machine learning models"
+    ],
+    "relevant_assessment_ids": ["python-new", "automata-data-science", "data-structures-new", "algorithms-new"]
+  },
+  {
+    "id": "trace_customer_service_entry",
+    "persona": "Retail operations manager hiring entry-level contact center staff.",
+    "facts": {"role": "Contact center agent", "seniority": "Entry-Level", "skills": ["customer service", "typing", "de-escalation"]},
+    "turns": [
+      "I need to hire a lot of entry-level contact center agents",
+      "They'll be handling customer complaints over the phone and email"
+    ],
+    "relevant_assessment_ids": ["contact-center-simulation", "customer-service-sjt", "customer-service-short-form", "data-entry-new"]
+  },
+  {
+    "id": "trace_manager_leadership",
+    "persona": "HR business partner hiring a first-line people manager.",
+    "facts": {"role": "People manager", "seniority": "Manager", "skills": ["leadership", "conflict resolution", "decision making"]},
+    "turns": [
+      "We're hiring a first-line manager who'll lead a team of 8",
+      "Need someone strong on conflict resolution and decision making, personality fit matters a lot"
+    ],
+    "relevant_assessment_ids": ["manager-sjt", "opq32r", "leadership-competency-assessment", "workplace-personality-inventory-ii", "adept-15"]
+  },
+  {
+    "id": "trace_grad_scheme",
+    "persona": "Campus recruiter running a graduate scheme with a cognitive+SJT battery.",
+    "facts": {"role": "Graduate scheme", "seniority": "Graduate", "skills": ["reasoning", "judgement"]},
+    "turns": [
+      "We run a graduate hiring scheme and want cognitive tests plus a situational judgement test",
+      "Keep total time under 45 minutes"
+    ],
+    "relevant_assessment_ids": ["verify-g-plus", "graduate-sjt", "verify-numerical", "verify-inductive", "verify-deductive"]
+  },
+  {
+    "id": "trace_frontend_dev",
+    "persona": "Engineering manager hiring a front-end React developer.",
+    "facts": {"role": "Front-end developer", "skills": ["React", "JavaScript", "HTML/CSS"], "seniority": "Mid-Professional"},
+    "turns": [
+      "Looking for assessments for a React front-end developer role",
+      "Mid-level, should also know core JavaScript and CSS"
+    ],
+    "relevant_assessment_ids": ["react-new", "javascript-new", "html-css-new", "automata-front-end"]
+  },
+  {
+    "id": "trace_sales_rep",
+    "persona": "Sales director hiring phone-based sales reps.",
+    "facts": {"role": "Sales representative", "skills": ["sales", "persuasion", "phone"], "seniority": "Entry-Level"},
+    "turns": [
+      "Hiring phone-based sales reps for a new outbound team",
+      "They need to be persuasive and handle objections well over the phone"
+    ],
+    "relevant_assessment_ids": ["sales-service-phone-simulation", "sales-fundamentals-new", "customer-service-sjt"]
+  },
+  {
+    "id": "trace_admin_assistant",
+    "persona": "Office manager hiring an administrative assistant.",
+    "facts": {"role": "Administrative assistant", "skills": ["Excel", "scheduling", "attention to detail"], "seniority": "Entry-Level"},
+    "turns": [
+      "Need to hire an administrative assistant",
+      "Should be comfortable with Excel and scheduling, and detail oriented"
+    ],
+    "relevant_assessment_ids": ["administrative-professional-short-form", "excel-new", "data-entry-new", "basic-computer-literacy"]
+  },
+  {
+    "id": "trace_devops_cloud",
+    "persona": "Infra lead hiring a cloud/DevOps engineer.",
+    "facts": {"role": "DevOps engineer", "skills": ["AWS", "Linux", "networking"], "seniority": "Mid-Professional"},
+    "turns": [
+      "Hiring a DevOps engineer who works mostly on AWS",
+      "Should also know Linux administration and basic networking"
+    ],
+    "relevant_assessment_ids": ["aws-new", "linux-new", "networking-new"]
+  },
+  {
+    "id": "trace_finance_analyst",
+    "persona": "Finance director hiring a financial analyst.",
+    "facts": {"role": "Financial analyst", "skills": ["financial accounting", "numerical reasoning", "Excel"], "seniority": "Professional Individual Contributor"},
+    "turns": [
+      "We're hiring a financial analyst",
+      "Strong numerical reasoning and accounting knowledge are must-haves, Excel too"
+    ],
+    "relevant_assessment_ids": ["financial-accounting-new", "verify-numerical", "excel-new", "financial-professional-short-form"]
+  }
+]
